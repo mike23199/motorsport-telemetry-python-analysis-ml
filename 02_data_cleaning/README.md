@@ -1,4 +1,4 @@
-# 2. Data Cleaning & Preprocessing
+# 02. Data Cleaning & Preprocessing
 
 ## 📌 Objective
 Clean and validate raw motorcycle telemetry data (10,350 samples at 20 Hz across 5 laps) based on the audit findings from Phase 1. The goal of this phase is to build a reproducible cleaning pipeline that removes non-informative channels, standardizes key signals, corrects sensor drift and vibration artifacts, and exports verified datasets ready for lap and telemetry analysis.
